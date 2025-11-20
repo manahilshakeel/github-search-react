@@ -1,0 +1,205 @@
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Most played banner */
+
+.most-played {
+  display: flex;
+  gap: 20px;
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a1d2b 40%, #3a4a59 100%);
+  padding: 20px;
+  border-radius: 15px;
+  align-items: center;
+}
+
+.most-played img {
+  width: 250px;
+  height: 250px;
+  border-radius: 15px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.most-played-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.most-played-info h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.most-played-info .song-name {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.most-played-info .singer-name {
+  font-size: 16px;
+  color: #ddd;
+}
+
+.play-btn {
+  width: 100px;
+  margin-top: 15px;
+  background: #101010;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.play-btn:hover {
+  background: white;
+  color: #101010;
+}
+
+/* Section title */
+
+.section-title {
+  font-size: 22px;
+  margin-top: 10px;
+  color: #fff;
+}
+
+/* Library playlists grid */
+
+.library-playlists {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.library-playlists .playlist {
+  flex: 1 1 calc(25% - 20px);
+  max-width: 200px;
+  background: #282828;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.library-playlists .playlist img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.library-playlists .playlist span {
+  font-size: 14px;
+  color: #fff;
+}
+
+.library-playlists .playlist:hover {
+  background: #1db954;
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+
+/* Small screens 0 to 600 */
+
+@media screen and (max-width: 600px) {
+  .content {
+    padding: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    overflow: visible;
+    min-height: 0;
+    padding-bottom: 90px;
+  }
+
+  .most-played {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .most-played img {
+    width: 100%;
+    height: auto;
+  }
+
+  .most-played-info h2 {
+    font-size: 22px;
+  }
+
+  .most-played-info .song-name {
+    font-size: 18px;
+  }
+
+  .library-playlists {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .library-playlists .playlist img {
+    height: 120px;
+  }
+}
+
+/* Medium screens 601 to 1000 */
+
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+  .content {
+    padding: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    padding-bottom: 90px;
+  }
+
+  .most-played {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    align-items: center;
+  }
+
+  .most-played img {
+    flex: 0 0 220px;
+    height: 220px;
+  }
+
+  .most-played-info {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .library-playlists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .library-playlists .playlist {
+    flex: 1 1 180px;
+    max-width: 250px;
+  }
+
+  .library-playlists .playlist img {
+    height: 140px;
+  }
+}

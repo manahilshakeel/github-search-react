@@ -1,0 +1,46 @@
+{
+  "trending": [
+    {
+      "image": "topmix.jpeg",
+      "title": "Top Hits 2025",
+      "link": "playlist-top-hits.html"
+    },
+    {
+      "image": "dailymix.jpeg",
+      "title": "Daily Mix",
+      "link": "playlist-daily-mix.html"
+    },
+    {
+      "image": "chillvibes.jpeg",
+      "title": "Chill Vibes",
+      "link": "playlist-chill-vibes.html"
+    },
+    {
+      "image": "workout.jpeg",
+      "title": "Workout Pump",
+      "link": "playlist-workout.html"
+    }
+  ],
+  "newReleases": [
+    {
+      "image": "hiphop.png",
+      "title": "Hip Hop Beats",
+      "link": "playlist-hiphop.html"
+    },
+    {
+      "image": "lofi.png",
+      "title": "Lo Fi Focus",
+      "link": "playlist-lofi.html"
+    },
+    {
+      "image": "pop.png",
+      "title": "Pop Fresh",
+      "link": "playlist-pop.html"
+    },
+    {
+      "image": "indie.png",
+      "title": "Indie Gems",
+      "link": "playlist-indie.html"
+    }
+  ]
+}

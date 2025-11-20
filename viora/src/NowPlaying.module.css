@@ -1,0 +1,88 @@
+.content {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(
+    135deg,
+    rgba(29, 185, 84, 0.7),
+    rgba(155, 89, 182, 0.7)
+  );
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.5);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+/* video */
+
+.video-wrapper {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* now playing box */
+
+.now-playing-box {
+  text-align: center;
+}
+
+.now-playing-box h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.album-cover img {
+  width: 280px;
+  height: 280px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  margin-bottom: 20px;
+}
+
+.now-playing-box h2 {
+  margin-bottom: 20px;
+}
+
+/* controls */
+
+.track-controls button {
+  background: none;
+  border: 2px solid #1db954;
+  color: #1db954;
+  font-size: 18px;
+  margin: 0 10px;
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.track-controls button:hover {
+  background: #1db954;
+  color: #fff;
+}
+
+/* phones 0 to 600 */
+
+@media screen and (max-width: 600px) {
+  .content {
+    padding: 20px 12px 90px 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+  }
+}
+
+/* medium screens 601 to 1000 */
+
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+  .content {
+    padding: 20px 16px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+  }
+}
